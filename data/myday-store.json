@@ -1,0 +1,88 @@
+{
+  "users": [
+    {
+      "id": "77ca98af-0ed9-4086-936e-09242c86e4f1",
+      "name": "octavio palanca",
+      "email": "octaviopalanca28@gmail.com",
+      "roleTitle": "",
+      "passwordHash": "ccb3c3b94df9fbef3692722bce0b069102e6038e09f8e731071bf030d9cd58434dc6316aa47556d12701b0b9a97b8e06257b027aac79de8a1a5fe274d4ca0afe",
+      "passwordSalt": "9473e200cec245706d26ad524cba25c2",
+      "theme": "light",
+      "wakeTime": "07:00",
+      "sleepTime": "23:00",
+      "dailyReadingGoal": 20,
+      "monthlyBudget": 1500,
+      "currency": "EUR",
+      "notificationsEnabled": false,
+      "defaultLeadMinutes": 10,
+      "alarmSoundEnabled": true,
+      "createdAt": "2026-12-31T19:56:15.704Z",
+      "role": "admin",
+      "suspended": false
+    }
+  ],
+  "userData": {
+    "77ca98af-0ed9-4086-936e-09242c86e4f1": {
+      "activities": [],
+      "books": [],
+      "videos": [],
+      "goals": [],
+      "habits": [],
+      "finances": [],
+      "financeCategories": [
+        "Alimentação",
+        "Habitação",
+        "Transporte",
+        "Saúde",
+        "Educação",
+        "Lazer",
+        "Salário",
+        "Negócios",
+        "Investimentos",
+        "Outros"
+      ],
+      "videoPlaylists": [
+        "Aprendizagem",
+        "Produtividade",
+        "Saúde & Treino",
+        "Desenvolvimento Pessoal"
+      ],
+      "journal": [],
+      "assistantHistory": [
+        {
+          "id": "7ab96b63-da63-47de-9c95-15b696bf7fee",
+          "role": "user",
+          "text": "Quais devem ser as minhas 3 prioridades hoje?",
+          "createdAt": "2026-12-31T20:01:03.850Z"
+        },
+        {
+          "id": "62e0f35e-8618-463f-b48c-5467bd7d8ad9",
+          "role": "assistant",
+          "text": "Como ainda não tens atividades, objetivos ou hábitos registados no MYDAY, e já são 20:01 (faltando cerca de 3 horas para a tua hora de dormir às 23:00), as tuas 3 prioridades práticas para fechar o dia de hoje (2026-12-31) devem ser: 1) Definir entre 1 a 3 objetivos principais para orientares a tua rotina nos próximos dias. 2) Escolher 2 ou 3 hábitos simples que queiras começar a acompanhar regularmente. 3) Planear o dia de amanhã (2027-01-01) distribuindo os blocos principais pelo teu horário entre as 07:00 e as 23:00. Quando registares estas informações, poderei ajudar-te a definir prioridades específicas com base nos teus dados reais.",
+          "suggestions": [],
+          "createdAt": "2026-12-31T20:01:16.835Z"
+        }
+      ]
+    }
+  },
+  "appConfig": {
+    "announcementEnabled": false,
+    "announcementTitle": "",
+    "announcementMessage": "",
+    "announcementType": "info",
+    "maintenanceMode": false,
+    "maintenanceMessage": "O MYDAY está em manutenção rápida para melhorias. Volta em breve.",
+    "allowNewRegistrations": true,
+    "welcomeMessage": "",
+    "updatedAt": "2026-12-31T20:36:33.812Z"
+  },
+  "auditLogs": [
+    {
+      "id": "9e3b174a-5a75-4e13-8066-b8e5cd0bbe4a",
+      "action": "owner_verified",
+      "actorEmail": "octaviopalanca28@gmail.com",
+      "details": "Conta designada como Proprietário e Administrador do MYDAY.",
+      "createdAt": "2026-12-31T20:36:33.812Z"
+    }
+  ]
+}

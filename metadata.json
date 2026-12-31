@@ -1,0 +1,6 @@
+{
+  "name": "MYDAY",
+  "description": "Organiza o teu tempo. Desenvolve a tua vida. Aplicação pessoal de produtividade, rotina, biblioteca, metas, finanças e diário com assistente inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
